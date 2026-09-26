@@ -49,4 +49,3 @@ The main objective is to build a complete cloud-based analytics pipeline that tr
 * Advanced geographic analysis
 * Automated data and dashboard refresh
 * Predictive analysis for dropped calls and network congestion
----
